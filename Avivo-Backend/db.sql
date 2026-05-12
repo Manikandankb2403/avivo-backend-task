@@ -17,4 +17,4 @@ INSERT INTO users (firstName, lastName, email, phone, company, role, country) VA
 ('Priya', 'Sharma', 'priya.sharma@example.com', '+91 9988776655', 'InnoSoft', 'UI/UX Designer', 'India'),
 ('Rahul', 'Verma', 'rahul.verma@example.com', '+91 9012345678', 'CodeCraft', 'Full Stack Developer', 'India'),
 ('Ananya', 'Iyer', 'ananya.iyer@example.com', '+91 9876501234', 'FinTech Labs', 'Data Analyst', 'India'),
-
+('Karthik', 'Reddy', 'karthik.reddy@example.com', '+91 8899776655', 'Avivo AI', 'ML Engineer', 'India');
